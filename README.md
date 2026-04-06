@@ -1,37 +1,67 @@
-# AI Developer Challenge April 2026 - build AI Agents with Generative AI Hub
+# SAP AI Developer Challenge April 2026 – Generative AI Hub
 
-For this month's coding challenge on the SAP Community, you will have the opportunity to learn more about the Orchestration Workflow available on Generative AI Hub with SAP AI Core. You will also work on building your first code-based agents with CrewAI and LiteLLM.
+This repository contains my solutions for the SAP AI Developer Challenge April 2026.
 
-**What you'll learn:** Build production-ready AI solutions that combine Retrieval-Augmented Generation (RAG) with intelligent agents. You will learn how to work with the APIs of the SAP Cloud SDK for AI to create an orchestration workflow including document grounding, and build code-based agents that leverage grounded document information to provide accurate, context-aware responses.
+The challenge focuses on building production-ready AI solutions using:
 
-The coding challenge will span over the next four weeks where you will be working on 4 separate challenges, one for each week. At the end of each week you need to upload the results of the given week's challenge. This can be a screenshot or a configuration file, but no worries, each week's challenge will exactly tell you what to do.
+- SAP AI Core
+- SAP Generative AI Hub
+- Retrieval-Augmented Generation (RAG)
+- AI Agents (CrewAI)
+- Vector embeddings (SAP HANA Cloud)
 
-But first, let's set the stage.
+## Use case
+The project demonstrates an intelligent assistant that helps users find information about German social services such as:
 
-## Setting the stage
+- Grundsicherung (basic income support)
+- Tafel Deutschland (food bank network)
 
-The United Nations has designated 2026 as the International Year of Volunteers and we want you to think about what such an initiative could be.
+The system retrieves relevant information from documents using vector search and provides grounded responses using LLMs.
 
-**Why this matters:** Volunteer organizations often struggle with information accessibility - experienced knowledge is scattered across documents, reports, and guides. By combining AI orchestration with document grounding, you can create intelligent assistants that make this knowledge instantly accessible to volunteers in the field, enabling them to make better decisions and have greater impact.
+---
 
-For this month's coding challenge, you'll build a system that could support volunteer initiatives by grounding and orchestrating contextual information to a Large Language Model (LLM). Here is the use case for this challenge:
+## Challenge Structure
 
-**Social Services in Germany**
+### Week 1 – Grounding with SAP Generative AI Hub
+Build a RAG pipeline using document grounding and prompt templates.
 
-For this month's code challenge, you will build an intelligent solution for social wellfare service recipients to fetch information about the "Grundsicherung", a social service for unemployed citizens in Germany. On top of that the service should help social wellfare service recipients to find information about food banks in Germany, these food banks are provided through an organization called "Tafel Deutschland".
+Notebook:
 
-## The Solution Diagram
+---
 
-For this challenge you are using different systems to achieve an automated grounding process and you will set up an orchestration workflow on Generative AI Hub.
+### Week 2 – AI Agents with CrewAI
+Create an AI agent connected to SAP Generative AI Hub models.
 
-![code_challenge_sd](./S3_Bucket_Orchestration_AICore.png)
+Notebook:
 
-# The Challenge
+---
 
-[Week 1](exercises/week1_grounding.ipynb) — Build a RAG pipeline using SAP Generative AI Hub's Orchestration Service with document grounding and prompt templates.
+### Week 3 – Agent with grounding tool
+Enable the agent to retrieve documents autonomously before responding.
 
-[Week 2](exercises/week2_agent.ipynb) — Create your first AI agent with CrewAI connected to LLMs via SAP Generative AI Hub.
+Notebook:
 
-[Week 3](exercises/week3_agent_grounding_tool.ipynb) — Give your agent a grounding tool so it can autonomously retrieve relevant documents before responding.
-                                                                                                                                    
-[Week 4](exercises/week4_rpt1.md) — Use SAP's RPT-1 foundation model to predict missing data points via regression and classification — no model training required.
+---
+
+### Week 4 – Prediction using SAP RPT-1
+Use SAP foundation model for regression and classification tasks.
+
+File:
+
+---
+
+## Technologies used
+
+- Python
+- SAP AI Core
+- SAP Generative AI Hub
+- SAP HANA Cloud Vector Engine
+- Jupyter Notebook
+- CrewAI
+- LiteLLM
+
+---
+
+## Author
+
+Sapana Gupta
